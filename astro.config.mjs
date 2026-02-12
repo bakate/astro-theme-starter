@@ -21,7 +21,7 @@ console.log(`Using Mermaid strategy: ${mermaidStrategy}`);
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://Calero0325.github.io', // IMPORTANT: Replace with your actual domain in production
+  site: 'https://calero0325.github.io', // IMPORTANT: Replace with your actual domain in production
   integrations: [
     react(),
     mdx({
